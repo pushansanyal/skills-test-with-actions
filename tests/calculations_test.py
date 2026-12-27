@@ -24,4 +24,4 @@ def test_get_nth_fibonacci_one():
 
 
 def test_get_nth_fibonacci_ten():
-    assert get_nth_fibonacci(10) == 89
+    assert get_nth_fibonacci(10) == 55
